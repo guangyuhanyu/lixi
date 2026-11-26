@@ -668,8 +668,10 @@ function wrapText(ctx, text, x, y, maxW, lh){
 $("#cardBtn").onclick = async ()=>{
   const btn = $("#cardBtn"), old = btn.textContent; btn.textContent = "Đang tạo thiệp…";
   try{
-    await Promise.all(["800 44px 'Playfair Display'","italic 600 30px 'Playfair Display'","400 80px 'Ma Shan Zheng'","600 28px 'Be Vietnam Pro'"].map(f=>document.fonts.load(f,"福年Tết")));
     const a = ART[state.art], tier = CFG.tiers.find(t=>t.id===state.tier);
+    const allText = a.hz + "丁未年·新年" + "GUANGYU HANYU Tiếng Trung cùng Guangyu Laoshi " + a.py + a.vi + "Chúc " + state.name + " năm mới vạn sự như ý! " + tier.short + " Mã quà " + state.code + " Zalo 0123456789";
+    await Promise.all(["800 44px 'Playfair Display'","italic 600 30px 'Playfair Display'","400 80px 'Ma Shan Zheng'","600 28px 'Be Vietnam Pro'"].map(f=>document.fonts.load(f, allText)));
+    await document.fonts.ready;
     const [art, logo, bg] = await Promise.all([loadImg(a.img), loadImg("img/logo-kem.png"), loadImg("img/nen-tet.jpg")]);
     const W=1080,H=1350, c=document.createElement("canvas"); c.width=W; c.height=H; const x=c.getContext("2d");
     const s = Math.max(W/bg.width, H/bg.height); x.drawImage(bg,(W-bg.width*s)/2,0,bg.width*s,bg.height*s);
