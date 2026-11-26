@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新年盲盒 · Mở túi gấm may mắn Tết 2027 · Guangyu Hanyu</title>
+<meta name="description" content="Mở túi gấm may mắn đầu xuân cùng Guangyu Hanyu: túi nào cũng có quà Tết.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Noto+Serif+SC:wght@500;700;900&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: rộn ràng, sang trọng, đêm Giao thừa
+IDEA: đêm pháo hoa trước cung điện, dây treo chữ và kệ túi gấm thêu
+PICTURE: tranh Tử Cấm Thành + pháo hoa động + 6 túi gấm thêu
+COLOUR & TYPE: đỏ son, vàng kim, kem; Ma Shan Zheng · Playfair Display · Be Vietnam Pro
+LAYOUT: một màn hình, dây chữ trên cùng, túi gấm ở giữa, tranh cắt giấy bốn góc
+*/
+:root{
+  --red:#C8202C; --red-d:#8E0F1A; --red-dd:#4E070D;
+  --gold:#F2C46B; --gold-l:#FFE9B0; --gold-d:#C98A2E;
+  --cream:#FFF7E6; --cream2:#FBEBC8; --ink:#3B0D0A; --jade:#2F8A72; --navy:#1E2A4A;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{height:100%}
+body{font-family:"Be Vietnam Pro",sans-serif;color:#fff;background:#140a12;overflow:hidden;-webkit-font-smoothing:antialiased}
+.zh{font-family:"Noto Serif SC",serif}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.nw{white-space:nowrap}
+
+/* ===== nền ===== */
+.bg{position:fixed;inset:-24px;z-index:0;background:#1a0b10 url(img/nen-tet.jpg) center 18%/cover no-repeat;filter:blur(5px) brightness(.62) saturate(1.15);animation:kenburns 40s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1.04)}to{transform:scale(1.1)}}
+.shade{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+   radial-gradient(ellipse 55% 60% at 50% 55%,rgba(24,6,10,.62),rgba(24,6,10,0) 75%),
+   linear-gradient(180deg,rgba(6,8,26,.55) 0%,rgba(6,8,26,.25) 30%,rgba(50,6,10,.40) 62%,rgba(30,4,8,.9) 100%)}
+#fw{position:fixed;inset:0;z-index:1;pointer-events:none}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ===== khung ===== */
+.page{position:relative;z-index:3;height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(10px,1.8vh,20px) clamp(14px,3vw,40px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand img{width:clamp(42px,6vh,56px);height:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.brand .t1{font-family:"Playfair Display",serif;font-weight:700;letter-spacing:.16em;font-size:clamp(14px,2vh,18px);color:var(--cream)}
+.brand .t2{font-family:"Playfair Display",serif;font-style:italic;font-weight:600;color:var(--gold);font-size:clamp(11.5px,1.55vh,14px)}
+.hr{display:flex;align-items:center;gap:10px}
+.tag{font-size:13px;color:var(--gold-l);border:1px solid rgba(242,196,107,.55);background:rgba(20,6,10,.35);padding:7px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.tag .zh{color:var(--gold);margin-right:6px}
+.music{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(20,6,10,.4);border:1px solid rgba(242,196,107,.6);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);position:relative}
+.music svg{width:20px;height:20px}
+.music.on{background:var(--red);border-color:var(--gold)}
+.music.on svg{animation:spin 4s linear infinite}
+.music.on::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid var(--gold);animation:ping 1.6s ease-out infinite}
+@keyframes ping{to{transform:scale(1.35);opacity:0}}
+.music.off{opacity:.55}
+
+main{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:clamp(5px,1.1vh,12px);min-height:0}
+
+/* ===== dây treo chữ ===== */
+.hang{width:min(900px,96vw,84vh);margin-top:-8px}
+.hang svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 8px 12px rgba(0,0,0,.5))}
+.hang .fr,.hang .tas,.hang .lan,.hang .coin{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.8s ease-in-out infinite}
+.hang .tas{animation-duration:2.4s}
+.hang .coin{animation-duration:2.9s}
+@keyframes sway{0%,100%{transform:rotate(-2.6deg)}50%{transform:rotate(2.6deg)}}
+.hang text{font-family:"Ma Shan Zheng",cursive}
+
+.py{font-weight:500;letter-spacing:.22em;font-size:clamp(11.5px,1.6vh,14px);color:var(--gold-l);text-transform:none}
+.py span{opacity:.75;letter-spacing:.06em}
+.py i{font-style:normal}
+h1{font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(22px,3.6vh,36px);line-height:1.15;text-wrap:balance;
+  background:linear-gradient(180deg,#FFF6D6 0%,#F7D27A 45%,#E0A443 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 0 rgba(78,7,13,.7)) drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+.lead{max-width:660px;font-size:clamp(13px,1.8vh,15.5px);line-height:1.6;color:rgba(255,247,230,.92);text-wrap:balance;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.lead b{color:var(--gold);font-weight:600}
+
+.namebar{display:flex;gap:10px;align-items:center;background:rgba(30,8,12,.55);border:1px solid rgba(242,196,107,.65);border-radius:999px;padding:5px 5px 5px 20px;width:min(560px,94vw);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.namebar input{flex:1;background:none;border:0;outline:none;color:#fff;font:500 16px "Be Vietnam Pro";padding:9px 2px}
+.namebar #ph{flex:0 1 150px}
+.namebar .sep{flex:none;width:1px;height:22px;background:rgba(242,196,107,.5)}
+.namebar input::placeholder{color:rgba(255,236,190,.6)}
+.namebar .ok{background:linear-gradient(180deg,#E8423F,#B3141F);color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 4px 10px rgba(179,20,31,.45);white-space:nowrap}
+.namebar:focus-within{border-color:var(--gold)}
+.namebar.shake{animation:nshake .45s}
+@keyframes nshake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.hint{font-size:12.5px;color:rgba(255,236,190,.85);min-height:17px;text-shadow:0 1px 4px rgba(0,0,0,.7)}
+.hint button{color:var(--gold);text-decoration:underline;font-size:12.5px}
+
+/* ===== túi gấm ===== */
+.stand{position:relative;padding:0 clamp(12px,2vw,26px) clamp(12px,1.8vh,18px);margin-top:clamp(2px,.8vh,8px)}
+.stand::after{content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(12px,1.8vh,18px);border-radius:4px;
+  background:linear-gradient(180deg,#B3141F,#5E0A12);border-top:2px solid var(--gold);box-shadow:0 12px 22px rgba(0,0,0,.5)}
+.stand::before{content:"";position:absolute;left:3%;right:3%;bottom:-8px;height:8px;background:#3A050A;border-radius:0 0 4px 4px}
+.pouches{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(8px,1.8vw,24px)}
+.pouch{--s:clamp(76px,min(11vw,15vh),130px);position:relative;width:var(--s);height:calc(var(--s)*1.25);transform-origin:50% 100%;animation:idle 4s ease-in-out infinite;transition:filter .25s}
+.pouch:nth-child(2){animation-delay:-.7s}.pouch:nth-child(3){animation-delay:-1.4s}.pouch:nth-child(4){animation-delay:-2.1s}.pouch:nth-child(5){animation-delay:-2.8s}.pouch:nth-child(6){animation-delay:-3.5s}
+@keyframes idle{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+.pouch svg{position:relative;z-index:1;width:100%;height:100%;overflow:visible}
+.pouch:not(.locked):hover{filter:drop-shadow(0 0 14px rgba(255,214,120,.75));animation-play-state:paused;transform:translateY(-6px)}
+.pouch.locked{cursor:default}
+.pouch .bow,.pouch .frill{transition:transform .6s cubic-bezier(.3,1.6,.5,1),opacity .5s;transform-box:fill-box;transform-origin:50% 100%}
+.pouch .glow{position:absolute;left:50%;top:14%;width:260%;aspect-ratio:1;transform:translate(-50%,-50%) scale(0);z-index:0;opacity:0;border-radius:50%;
+  background:repeating-conic-gradient(rgba(255,226,150,.65) 0 7deg,transparent 7deg 20deg);
+  -webkit-mask:radial-gradient(circle,#000 8%,transparent 64%);mask:radial-gradient(circle,#000 8%,transparent 64%);transition:transform .8s,opacity .8s}
+.pouch .scroll{position:absolute;z-index:2;left:50%;top:18%;width:38%;height:16%;transform:translate(-50%,0) scale(.3);opacity:0;border-radius:4px;
+  background:linear-gradient(90deg,#C98A2E,#FFF0C4 18%,#FFF7E6 50%,#FFF0C4 82%,#C98A2E);box-shadow:0 4px 10px rgba(0,0,0,.4);transition:transform .9s cubic-bezier(.2,1.4,.4,1) .25s,opacity .4s .25s}
+.pouch.shaking{animation:shake .9s ease-in-out infinite}
+@keyframes shake{0%,100%{transform:rotate(0)}10%{transform:rotate(-10deg) translateY(-6px)}20%{transform:rotate(9deg)}30%{transform:rotate(-8deg) translateY(-4px)}40%{transform:rotate(7deg)}50%{transform:rotate(-5deg)}60%{transform:rotate(4deg)}75%{transform:rotate(-2deg)}}
+.pouch.open{animation:none}
+.pouch.open .bow{transform:translateY(-40%) rotate(-25deg) scale(.4);opacity:0}
+.pouch.open .frill{transform:scaleX(1.18) scaleY(1.12)}
+.pouch.open .glow{transform:translate(-50%,-50%) scale(1);opacity:1;animation:rays 7s linear infinite}
+.pouch.open .scroll{transform:translate(-50%,-120%) scale(1);opacity:1}
+@keyframes rays{from{transform:translate(-50%,-50%) scale(1) rotate(0)}to{transform:translate(-50%,-50%) scale(1) rotate(360deg)}}
+.pouch.dim{opacity:.45;filter:saturate(.5)}
+.pouch.hidden-ed .glow{background:repeating-conic-gradient(rgba(255,205,80,.95) 0 9deg,transparent 9deg 18deg)}
+
+.prizes{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 8px;max-width:980px;margin-top:clamp(4px,1vh,10px)}
+.prizes span{font-size:12.5px;padding:4px 12px;border-radius:999px;background:rgba(30,8,12,.5);border:1px solid rgba(242,196,107,.4);color:var(--cream);white-space:nowrap}
+.prizes span b{color:var(--gold);font-weight:700}
+.prizes span.hid{background:linear-gradient(90deg,rgba(200,32,44,.7),rgba(142,15,26,.7));border-color:var(--gold);color:var(--gold-l)}
+
+footer{display:flex;justify-content:center;align-items:center;gap:6px 18px;flex-wrap:wrap;font-size:12px;color:rgba(255,236,190,.75);padding-top:6px;text-shadow:0 1px 4px rgba(0,0,0,.8);text-align:center}
+footer a,footer button{color:var(--gold);text-decoration:none;font-size:inherit}
+footer button{text-decoration:underline;text-underline-offset:3px}
+
+/* ===== thẻ kết quả ===== */
+.overlay{position:fixed;inset:0;z-index:20;background:rgba(18,4,8,.74);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:14px}
+.overlay.show{display:flex;animation:fade .35s}
+@keyframes fade{from{opacity:0}}
+.result{position:relative;width:min(880px,100%);max-height:calc(100dvh - 28px);overflow:auto;background:var(--cream);color:var(--ink);border-radius:12px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);
+  box-shadow:0 0 0 3px var(--gold),0 0 0 6px var(--red-d),0 30px 70px rgba(0,0,0,.55);animation:pop .55s cubic-bezier(.2,1.5,.4,1)}
+@keyframes pop{from{transform:scale(.6) translateY(40px);opacity:0}}
+.result .art{position:relative;background:radial-gradient(circle at 50% 40%,#D8343A,#8E0F1A 75%);display:flex;align-items:center;justify-content:center;padding:24px;border-radius:12px 0 0 12px;overflow:hidden}
+.result .art::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 45%,rgba(242,196,107,.12) 0 2px,transparent 2px 22px)}
+.result .art img{position:relative;max-height:min(60vh,500px);max-width:100%;border-radius:4px;box-shadow:0 0 0 2px var(--gold),0 14px 30px rgba(0,0,0,.45)}
+.result.hidden-ed{grid-template-columns:1fr}
+.result.hidden-ed .art{border-radius:12px 12px 0 0;padding:20px 20px 16px}
+.result.hidden-ed .art img{max-height:30vh;width:100%;object-fit:cover}
+.hid-badge{display:none}
+.result.hidden-ed .hid-badge{display:block;position:absolute;z-index:2;top:30px;left:32px;background:linear-gradient(180deg,#FFE9B0,#F2C46B);color:var(--red-d);font:900 14px "Noto Serif SC";padding:6px 14px;border-radius:3px;letter-spacing:.12em;box-shadow:0 3px 10px rgba(0,0,0,.35)}
+.result .info{padding:clamp(18px,3vh,30px) clamp(18px,3vw,34px);display:flex;flex-direction:column;gap:clamp(8px,1.4vh,13px)}
+.close{position:absolute;top:10px;right:12px;z-index:3;width:40px;height:40px;border-radius:50%;color:var(--red-d);font-size:24px;line-height:1;background:rgba(255,247,230,.85)}
+.close:hover{background:var(--cream2)}
+.congrats{font:700 12.5px "Be Vietnam Pro";color:var(--red);letter-spacing:.12em}
+.prize-title{font:800 clamp(26px,4.2vh,36px)/1.12 "Playfair Display",serif;color:var(--ink);text-wrap:balance}
+.prize-title em{color:var(--red);font-style:normal}
+.prize-desc{font-size:14.5px;line-height:1.55;color:#4a2a22}
+.bless{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #EBCB86;border-radius:10px;padding:10px 14px}
+.bless .hz{font:400 clamp(30px,4.4vh,38px)/1.1 "Ma Shan Zheng";color:var(--red);letter-spacing:.06em;white-space:nowrap}
+.bless .pyx{color:#6B4A1A;font-weight:600;font-size:14px}
+.bless .vi{font-size:13px;color:#5a4038}
+.bless .spk{margin-left:auto;flex:none;width:44px;height:44px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 3px 8px rgba(200,32,44,.4)}
+.bless .spk:hover{background:var(--red-d)}
+.extra{display:none;gap:10px;align-items:center;background:linear-gradient(90deg,#FFF0C4,#FFF7E6);border:1px solid #EBCB86;border-radius:8px;padding:9px 12px;font-size:13.5px;line-height:1.45}
+.extra.show{display:flex}
+.extra .ic{flex:none;width:32px;height:32px;border-radius:50%;background:var(--red);color:var(--gold-l);display:grid;place-items:center;font:700 15px "Noto Serif SC"}
+.extra b{color:var(--red-d)}
+#rRef{white-space:nowrap}
+.refbtn{flex:none;margin-left:auto;font-size:12.5px;font-weight:600;color:#fff;background:var(--jade);padding:9px 11px;border-radius:8px;white-space:nowrap}
+.refbtn.done{background:#155446}
+.codebox{display:flex;align-items:center;gap:10px;border:1.5px dashed var(--gold-d);border-radius:10px;padding:8px 8px 8px 14px;background:#FFF2D2}
+.codebox .lb{font-size:11px;color:#8a6a3a;letter-spacing:.12em;font-weight:600}
+.codebox .cd{font:700 clamp(17px,2.5vh,21px) "Playfair Display",serif;color:var(--red-d);letter-spacing:.05em}
+.codebox button{margin-left:auto;font-size:13px;font-weight:600;color:var(--red-d);border:1px solid var(--red-d);padding:9px 13px;border-radius:8px;white-space:nowrap}
+.codebox button.done{background:var(--red-d);color:#fff}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{flex:1 1 190px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 14px;border-radius:10px;font-weight:700;font-size:14.5px;text-decoration:none}
+.btn.red{background:linear-gradient(180deg,#E8423F,#B3141F);color:#fff;box-shadow:0 4px 12px rgba(179,20,31,.35)}
+.btn.gold{background:linear-gradient(180deg,#FFE9B0,#F2C46B);color:var(--red-dd);box-shadow:0 4px 12px rgba(201,138,46,.35)}
+.terms-mini{font-size:11.5px;line-height:1.5;color:#7a5e52}
+
+.rules{position:relative;width:min(580px,100%);max-height:calc(100dvh - 28px);overflow:auto;background:var(--cream);color:var(--ink);border-radius:12px;padding:30px 30px 26px;box-shadow:0 0 0 3px var(--gold),0 0 0 6px var(--red-d),0 30px 60px rgba(0,0,0,.5)}
+.rules h3{font:800 26px "Playfair Display",serif;color:var(--red-d)}
+.rules .zh{color:var(--red);font-size:14px}
+.rules ol{margin:14px 0 0 20px;display:grid;gap:8px;font-size:14px;line-height:1.55}
+.rules li::marker{color:var(--red);font-weight:700}
+
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:30}
+.testbar{position:fixed;z-index:15;top:0;left:50%;transform:translateX(-50%);background:linear-gradient(180deg,#FFE9B0,#F2C46B);color:#5E0A12;font:700 11.5px "Be Vietnam Pro";letter-spacing:.08em;padding:5px 14px;border-radius:0 0 10px 10px;box-shadow:0 4px 12px rgba(0,0,0,.35);white-space:nowrap}
+.testbar[hidden]{display:none}
+
+/* ===== điện thoại ===== */
+@media (max-width:760px){
+  body{overflow-x:hidden;overflow-y:auto}
+  .bg{background-image:url(img/nen-tet-sm.jpg);background-position:center 30%}
+  .page{height:auto;min-height:100dvh;padding:12px 14px 16px}
+  .brand .t2{display:none}
+  .tag{display:none}
+  main{padding:14px 0 6px;gap:8px}
+  .hang{width:100%;margin-top:0}
+  h1 .l2{display:block}
+  .py span{display:block;margin-top:2px}
+  .py .dot{display:none}
+  .stand::after,.stand::before{display:none}
+  .pouch::after{content:"";position:absolute;left:-14%;right:-14%;bottom:-6px;height:9px;z-index:-1;border-radius:3px;background:linear-gradient(180deg,#B3141F,#5E0A12);border-top:1.5px solid var(--gold);box-shadow:0 8px 12px rgba(0,0,0,.4)}
+  .lead{font-size:14px;padding:0 4px}
+  .stand{padding:0 10px 14px;width:100%}
+  .pouches{grid-template-columns:repeat(3,1fr);row-gap:6px;justify-items:center}
+  .pouch{--s:min(25vw,104px)}
+  .prizes span{font-size:12px}
+  .namebar{flex-wrap:wrap;border-radius:18px;padding:4px 6px 6px;gap:0}
+  .namebar input,.namebar #ph{flex:1 1 100%;padding:12px 12px}
+  .namebar .sep{width:100%;height:1px}
+  .namebar .ok{flex:1 1 100%;margin-top:6px;border-radius:12px}
+  .result{grid-template-columns:1fr}
+  .result .art{border-radius:12px 12px 0 0;padding:16px}
+  .result .art img{max-height:32vh}
+  .result .info{padding:18px 16px 20px}
+  .bless .hz{font-size:32px}
+  .extra{flex-wrap:wrap}
+  .refbtn{width:100%;margin-left:0}
+}
+@media (max-height:780px) and (min-width:761px){ .lead{display:none} }
+@media (max-height:680px) and (min-width:761px){ .prizes{display:none} }
+@media (prefers-reduced-motion:reduce){ .bg,.hang *,.pouch{animation:none!important} }
+</style>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true"></div>
+<div class="shade" aria-hidden="true"></div>
+<canvas id="fw" aria-hidden="true"></canvas>
+
+<div class="testbar" id="testbar" hidden>BẢN THỬ NGHIỆM · kết quả chưa tính vào quà thật</div>
+<div class="page">
+  <header>
+    <a class="brand" href="https://guangyuhanyu.github.io/">
+      <img src="img/logo-kem.png" alt="Con dấu Guangyu Laoshi">
+      <div><div class="t1">GUANGYU HANYU</div><div class="t2">Tiếng Trung cùng Guangyu Laoshi</div></div>
+    </a>
+    <div class="hr">
+      <div class="tag"><span class="zh">丁未年</span>Tết Đinh Mùi 2027</div>
+      <button class="music" id="music" type="button" aria-label="Bật/tắt nhạc nền">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#FFE9B0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="hang" id="hang" role="img" aria-label="新年盲盒 xīnnián mánghé"></div>
+    <div class="py">xīnnián mánghé <span><i class="dot">· </i>Hộp quà bí ẩn đón năm mới</span></div>
+    <h1><span class="nw">Mở túi gấm may mắn</span> <span class="l2 nw">– túi nào cũng có quà</span></h1>
+    <p class="lead">Mỗi túi gấm có một phần quà: <b>ưu đãi học phí</b> hoặc <b>bao lì xì may mắn</b>, kèm câu chúc Tết và <b>mã quà tặng người thân</b>. Cả mùa Tết chỉ có <b class="nw">1 túi ẩn 隐藏款 giảm 20%</b>.</p>
+
+    <form class="namebar" id="nameForm" autocomplete="off">
+      <input id="nm" maxlength="28" placeholder="Tên của Anh/chị/bạn" aria-label="Tên của Anh/chị/bạn" autocomplete="name">
+      <span class="sep"></span>
+      <input id="ph" type="tel" inputmode="numeric" maxlength="14" placeholder="Số Zalo" aria-label="Số Zalo" autocomplete="tel">
+      <button class="ok" type="submit">Chọn túi</button>
+    </form>
+    <div class="hint" id="hint">Số Zalo để Thầy liên hệ trao quà. Học viên mới cũng mở túi được nhé!</div>
+
+    <div class="stand"><div class="pouches" id="pouches"></div></div>
+
+    <div class="prizes" aria-label="Các phần quà">
+      <span>Giảm <b>5%</b></span><span>Giảm <b>8%</b></span><span>Giảm <b>10%</b></span><span>Tặng <b>+1 buổi</b></span>
+      <span>Lì xì <b>66k</b></span><span class="hid">Lì xì <b>168k</b> · 1 bao</span><span class="hid">隐藏款 Giảm <b>20%</b> · 1 suất</span><span>Túi nào cũng kèm <b>mã tặng người thân</b></span>
+    </div>
+  </main>
+
+  <footer>
+    <button type="button" id="rulesBtn">Thể lệ nhận quà</button>
+    <span>Zalo <a href="https://zalo.me/0358840411" target="_blank" rel="noopener">0358 840 411</a></span>
+    <span>Tranh minh họa: <span class="zh">闲者自成</span> · Tranh nền: rednote 2949791906</span>
+  </footer>
+</div>
+
+<audio id="bgm" src="audio/nhac-tet.mp3" loop preload="none"></audio>
+
+<div class="overlay" id="resOv" role="dialog" aria-modal="true">
+  <div class="result" id="result">
+    <button class="close" data-close aria-label="Đóng">×</button>
+    <div class="art"><span class="hid-badge">隐藏款 · TÚI ẨN</span><img id="rArt" alt=""></div>
+    <div class="info">
+      <div class="congrats" id="rHello">CHÚC MỪNG</div>
+      <div class="prize-title" id="rTitle"></div>
+      <div class="prize-desc" id="rDesc"></div>
+      <div class="bless">
+        <div><div class="hz" id="rHz"></div><div class="pyx" id="rPy"></div><div class="vi" id="rVi"></div></div>
+        <button class="spk" id="rSpk" aria-label="Nghe đọc">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+        </button>
+      </div>
+      <div class="extra show" id="rExtra"><span class="ic">赠</span><div><b>Quà kèm: mã tặng người thân <span id="rRef"></span></b><br>Người thân, bạn bè của Anh/chị/bạn đăng ký khóa đầu tiên được giảm 5% học phí.</div><button type="button" id="refBtn" class="refbtn">Gửi người thân</button></div>
+      <div class="codebox">
+        <div><div class="lb" id="rCodeLb">MÃ QUÀ CỦA BẠN</div><div class="cd" id="rCode"></div></div>
+        <button id="copyBtn" type="button">Sao chép</button>
+      </div>
+      <div class="actions">
+        <a class="btn red" id="zaloBtn" href="https://zalo.me/0358840411" target="_blank" rel="noopener">Gửi mã cho Thầy qua Zalo</a>
+        <button class="btn gold" id="cardBtn" type="button">Tải thiệp Tết</button>
+      </div>
+      <div class="terms-mini" id="rTerms">Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã. Lì xì Thầy chuyển qua Zalo, Anh/chị/bạn kết bạn Zalo 0358 840 411 với Thầy để nhận. Mã tặng người thân dùng 1 lần cho học viên mới, trong vòng 3 tháng. Lớp nhóm: ưu đãi % tính trên phần học phí của người trúng; tặng 1 buổi áp dụng cho cả nhóm, mỗi nhóm tối đa 1 mã. Không áp dụng cùng chương trình khác.</div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="rulesOv" role="dialog" aria-modal="true">
+  <div class="rules">
+    <button class="close" data-close aria-label="Đóng">×</button>
+    <h3>Thể lệ nhận quà</h3>
+    <div class="zh">新年盲盒 · 丁未年</div>
+    <ol>
+      <li>Mỗi số Zalo được mở 1 túi gấm. Học viên đang học và người mới đều tham gia được. Chương trình mở đến hết Rằm tháng Giêng (20/02/2027).</li>
+      <li>Mỗi túi có 1 phần quà chính: giảm 5%, 8%, 10% học phí, tặng thêm 1 buổi học, hoặc bao lì xì 66.000đ (六六大顺) hay 168.000đ (一路发, chỉ 1 bao). Mỗi giải có số suất giới hạn; khi hết suất, túi sẽ là giảm 5%.</li>
+      <li>Túi ẩn 隐藏款 giảm 20% học phí: cả mùa Tết chỉ có 1 suất, có người trúng là hết.</li>
+      <li>Lì xì Thầy chuyển qua Zalo, Anh/chị/bạn kết bạn Zalo 0358 840 411 với Thầy để nhận.</li>
+      <li>Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã.</li>
+      <li>Túi nào cũng kèm 1 mã tặng người thân: người thân, bạn bè đăng ký khóa đầu tiên được giảm 5% học phí, trong vòng 3 tháng, mỗi mã dùng 1 lần.</li>
+      <li>Lớp nhóm đóng học phí chung: ưu đãi % tính trên phần học phí của người trúng; tặng 1 buổi áp dụng cho cả nhóm, mỗi nhóm dùng tối đa 1 mã.</li>
+      <li>Không áp dụng cùng chương trình khác, không quy đổi ưu đãi thành tiền mặt.</li>
+    </ol>
+  </div>
+</div>
+
+<canvas class="confetti" id="cf"></canvas>
+
+<script>
+{
+/* ======= CẤU HÌNH – Thầy có thể sửa ở đây ======= */
+const CFG = {
+  /* Dán link Ứng dụng web Apps Script vào đây. Để trống = chế độ thử (bốc ngay trên máy, không lưu vào Sheet). */
+  api: "https://script.google.com/macros/s/AKfycbwX8jv4cfF7GCxAi47CIOwNMBZvFjO-JAgRkhdldDrfdJugm35RZoZig8s4pPM2D6Dh/exec",
+  storeKey: "gy_xinnian_2027_v2",
+  tiers: [
+    {id:"AN",   title:"Túi ẩn – giảm <em>20%</em> học phí", short:"Túi ẩn – giảm 20% học phí", desc:"Chúc mừng! Anh/chị/bạn đã mở trúng túi ẩn duy nhất của mùa Tết. Ưu đãi dùng cho khóa tiếp theo.", art:["wufu"], hidden:true},
+    {id:"L168", title:"Lì xì <em>168.000đ</em>", short:"Lì xì 168.000đ", desc:"一路发 yí lù fā – phát tài suốt chặng đường. Bao lì xì lớn nhất mùa Tết! Anh/chị/bạn kết bạn Zalo với Thầy để nhận nhé.", art:["cai"], big:true},
+    {id:"L66",  title:"Lì xì <em>66.000đ</em>", short:"Lì xì 66.000đ", desc:"六六大顺 liù liù dà shùn – mọi việc thuận buồm xuôi gió. Anh/chị/bạn kết bạn Zalo với Thầy để nhận nhé.", art:["cai"]},
+    {id:"1B",   title:"Tặng thêm <em>1 buổi</em> học", short:"Tặng thêm 1 buổi học", desc:"Đăng ký khóa tiếp theo, Anh/chị/bạn được học thêm 1 buổi miễn phí.", art:["lu"]},
+    {id:"10",   title:"Giảm <em>10%</em> học phí", short:"Giảm 10% học phí", desc:"Ưu đãi 10% học phí cho khóa Anh/chị/bạn đăng ký tiếp theo.", art:["sho"]},
+    {id:"08",   title:"Giảm <em>8%</em> học phí", short:"Giảm 8% học phí", desc:"Ưu đãi 8% học phí cho khóa Anh/chị/bạn đăng ký tiếp theo.", art:["fu"]},
+    {id:"05",   title:"Giảm <em>5%</em> học phí", short:"Giảm 5% học phí", desc:"Ưu đãi 5% học phí cho khóa Anh/chị/bạn đăng ký tiếp theo.", art:["hy"]}
+  ],
+  /* chỉ dùng cho chế độ thử – số phiếu thật nằm trong Google Sheet */
+  demoUrn: {AN:1, L168:1, L66:5, "1B":7, "10":8, "08":11, "05":11}
+};
+const ART = {
+  hy:  {img:"img/card_hy.webp",  hz:"喜上眉梢", py:"xǐ shàng méi shāo", vi:"Niềm vui rạng rỡ trên nét mày"},
+  fu:  {img:"img/card_fu.webp",  hz:"福寿康宁", py:"fú shòu kāng níng", vi:"Phúc thọ, an khang"},
+  sho: {img:"img/card_sho.webp", hz:"延年益寿", py:"yán nián yì shòu", vi:"Sống lâu, mạnh khỏe"},
+  cai: {img:"img/card_cai.webp", hz:"招财进宝", py:"zhāo cái jìn bǎo", vi:"Chiêu tài tiến bảo, tiền vào như nước"},
+  lu:  {img:"img/card_lu.webp",  hz:"金榜题名", py:"jīn bǎng tí míng", vi:"Thi cử đỗ đạt, tên ghi bảng vàng"},
+  wufu:{img:"img/wufu.webp",     hz:"五福临门", py:"wǔ fú lín mén", vi:"Ngũ phúc lâm môn – năm điều phúc đến nhà"}
+};
+/* 6 túi gấm: chữ thêu, màu thân (sáng, chính, tối), màu tua */
+const POUCH = [
+  {ch:"福", l:"#F0605A", m:"#C8202C", d:"#6E0A14", t:"#F2C46B"},
+  {ch:"禄", l:"#63BFA0", m:"#2F8A72", d:"#0F4A3C", t:"#C8202C"},
+  {ch:"寿", l:"#5677B8", m:"#26457F", d:"#101F45", t:"#F2C46B"},
+  {ch:"喜", l:"#FFD98A", m:"#E0A443", d:"#8A5512", t:"#C8202C"},
+  {ch:"财", l:"#F5A7BA", m:"#D9688A", d:"#7E2442", t:"#2F8A72"},
+  {ch:"吉", l:"#B194D6", m:"#7B5AA6", d:"#3E2766", t:"#F2C46B"}
+];
+
+const $ = s => document.querySelector(s);
+const rnd = n => { const c="ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; const a=new Uint32Array(n); try{crypto.getRandomValues(a);}catch(e){for(let i=0;i<n;i++)a[i]=Math.random()*1e9;} return [...a].map(v=>c[v%c.length]).join(""); };
+const store = {
+  get(){ try{ return JSON.parse(localStorage.getItem(CFG.storeKey)||"null"); }catch(e){ return null; } },
+  set(v){ try{ localStorage.setItem(CFG.storeKey, JSON.stringify(v)); }catch(e){} }
+};
+
+/* ======= dây treo chữ (SVG) ======= */
+{
+  const LOBE = "M25.1 25.1 A25 25 0 0 1 74.9 25.1 A25 25 0 0 1 74.9 74.9 A25 25 0 0 1 25.1 74.9 A25 25 0 0 1 25.1 25.1Z";
+  const sc = k => `translate(50 50) scale(${k}) translate(-50 -50)`;
+  const RUYI = "M-14 0 C-14 -12 -2 -14 0 -6 C2 -14 14 -12 14 0 C14 8 6 11 0 6 C-6 11 -14 8 -14 0Z";
+  const knot = (y,r) => `<g transform="translate(0 ${y}) rotate(45)">
+      <rect x="${-r}" y="${-r}" width="${2*r}" height="${2*r}" rx="1.5" fill="url(#gRed)" stroke="#F2C46B" stroke-width="1.2"/>
+      <path d="M${-r} 0H${r}M0 ${-r}V${r}M${-r/2} ${-r}V${r}M${r/2} ${-r}V${r}M${-r} ${-r/2}H${r}M${-r} ${r/2}H${r}" stroke="#F2C46B" stroke-width=".6" opacity=".8"/>
+      <circle cx="${-r}" cy="${-r}" r="${r*.45}" fill="none" stroke="#C8202C" stroke-width="1.6"/><circle cx="${r}" cy="${r}" r="${r*.45}" fill="none" stroke="#C8202C" stroke-width="1.6"/>
+      <circle cx="${r}" cy="${-r}" r="${r*.45}" fill="none" stroke="#C8202C" stroke-width="1.6"/><circle cx="${-r}" cy="${r}" r="${r*.45}" fill="none" stroke="#C8202C" stroke-width="1.6"/></g>`;
+  const tassel = (y,len,col) => {
+    let st=""; for(let i=-6;i<=6;i++){ st+=`<path d="M${i*.55} ${y+10} Q${i*.9} ${y+10+len*.6} ${i*1.15} ${y+10+len}" stroke="${col}" stroke-width="1.1" fill="none" opacity="${.75+Math.abs(i)%2*.25}"/>`; }
+    return `<g class="tas"><path d="M-5 ${y} H5 L7 ${y+10} H-7Z" fill="url(#gGold)" stroke="#8E5F14" stroke-width=".6"/>${st}
+      <rect x="-7.5" y="${y+14}" width="15" height="3" rx="1" fill="url(#gGold)"/></g>`;
+  };
+  const frame = (ch,i) => {
+    const notes=[[26,26,-45],[74,26,45],[74,74,135],[26,74,-135]].map(([x,y,a])=>`<path d="${RUYI}" transform="translate(${x} ${y}) rotate(${a}) scale(.32)" fill="url(#gGold)" stroke="#8E5F14" stroke-width="1.5"/>`).join("");
+    return `<g class="fr" style="animation-delay:${-i*.95}s">
+      <path d="M0 0V13" stroke="url(#gGold)" stroke-width="1.8"/>${knot(21,6.5)}<path d="M0 29V36" stroke="url(#gGold)" stroke-width="1.8"/>
+      <g transform="translate(-70 33) scale(1.4)">
+        <use href="#lobe" fill="url(#gGold)" stroke="#8E5F14" stroke-width=".8"/>
+        <use href="#lobe" transform="${sc(.9)}" fill="url(#gRed)"/>
+        <use href="#lobe" transform="${sc(.84)}" fill="none" stroke="#FFE9B0" stroke-width="1.6" stroke-linecap="round" stroke-dasharray=".01 3.2"/>
+        <use href="#lobe" transform="${sc(.765)}" fill="url(#gCream)" stroke="#C98A2E" stroke-width="1.3"/>
+        <use href="#lobe" transform="${sc(.69)}" fill="none" stroke="#E0A443" stroke-width=".7"/>
+        ${notes}
+        <text x="50" y="52" text-anchor="middle" dominant-baseline="central" font-size="42" fill="url(#gInk)" stroke="#FFF7E6" stroke-width=".4" paint-order="stroke">${ch}</text>
+      </g>
+      <circle cx="0" cy="176" r="3.8" fill="url(#gGold)" stroke="#8E5F14" stroke-width=".6"/>${knot(187,5)}
+      ${tassel(195,40,"#C8202C")}
+    </g>`;
+  };
+  const lantern = () => `<g class="lan"><path d="M0 0V26" stroke="url(#gGold)" stroke-width="1.6"/>
+      <rect x="-10" y="26" width="20" height="6" rx="1.5" fill="url(#gGold)"/>
+      <ellipse cx="0" cy="52" rx="24" ry="21" fill="url(#gRed)"/>
+      <ellipse cx="0" cy="52" rx="15" ry="21" fill="none" stroke="#8E0F1A" stroke-width="1"/><ellipse cx="0" cy="52" rx="6" ry="21" fill="none" stroke="#8E0F1A" stroke-width="1"/>
+      <path d="M-22 44 H22 M-22 60 H22" stroke="#F2C46B" stroke-width="1" opacity=".75"/>
+      <text x="0" y="53" text-anchor="middle" dominant-baseline="central" font-size="17" fill="#FFE9B0">福</text>
+      <rect x="-10" y="72" width="20" height="6" rx="1.5" fill="url(#gGold)"/>${tassel(78,26,"#E0A443")}</g>`;
+  const coin = () => `<g class="coin"><path d="M0 0V10" stroke="url(#gGold)" stroke-width="1.2"/><circle cx="0" cy="18" r="8" fill="url(#gGold)" stroke="#8E5F14" stroke-width=".8"/><rect x="-2.6" y="15.4" width="5.2" height="5.2" fill="#5E0A12"/><circle cx="0" cy="18" r="6.2" fill="none" stroke="#8E5F14" stroke-width=".5"/></g>`;
+  const XS=[175,325,475,625];
+  const cord = "M36 30 Q105 46 175 34 Q250 50 325 34 Q400 48 475 34 Q550 50 625 34 Q695 46 764 30";
+  const svg = `<svg viewBox="0 0 800 285" aria-hidden="true">
+    <defs>
+      <path id="lobe" d="${LOBE}"/>
+      <linearGradient id="gGold" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFF3CF"/><stop offset=".5" stop-color="#F2C46B"/><stop offset="1" stop-color="#B9822A"/></linearGradient>
+      <radialGradient id="gRed" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#EE4A45"/><stop offset=".6" stop-color="#C21B27"/><stop offset="1" stop-color="#7A0C16"/></radialGradient>
+      <radialGradient id="gCream" cx=".5" cy=".42" r=".62"><stop offset="0" stop-color="#FFFDF6"/><stop offset=".75" stop-color="#FFF1D2"/><stop offset="1" stop-color="#F6D99A"/></radialGradient>
+      <linearGradient id="gInk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#D42A33"/><stop offset="1" stop-color="#7A0C16"/></linearGradient>
+    </defs>
+    <path d="${cord}" fill="none" stroke="#6E0A14" stroke-width="7" stroke-linecap="round"/>
+    <path d="${cord}" fill="none" stroke="#C8202C" stroke-width="5" stroke-linecap="round"/>
+    <path d="${cord}" fill="none" stroke="#F2C46B" stroke-width="2" stroke-dasharray="4 5"/>
+    <path d="${cord}" fill="none" stroke="#FF8A7A" stroke-width="1" stroke-dasharray="4 5" stroke-dashoffset="4.5" opacity=".7"/>
+    <path d="${RUYI}" transform="translate(26 30) rotate(-90) scale(.95)" fill="url(#gGold)" stroke="#8E5F14" stroke-width="1"/>
+    <circle cx="28" cy="30" r="3" fill="#C8202C"/>
+    <path d="${RUYI}" transform="translate(774 30) rotate(90) scale(.95)" fill="url(#gGold)" stroke="#8E5F14" stroke-width="1"/>
+    <circle cx="772" cy="30" r="3" fill="#C8202C"/>
+    <g transform="translate(80 37)">${lantern()}</g>
+    <g transform="translate(720 37)">${lantern()}</g>
+    ${[250,400,550].map(x=>`<g transform="translate(${x} 43)">${coin()}</g>`).join("")}
+    ${XS.map(x=>`<circle cx="${x}" cy="34" r="4" fill="url(#gGold)" stroke="#8E5F14" stroke-width=".6"/>`).join("")}
+    ${["新","年","盲","盒"].map((ch,i)=>`<g transform="translate(${XS[i]} 34)">${frame(ch,i)}</g>`).join("")}
+  </svg>`;
+  const host = $("#hang"); host.innerHTML = svg;
+  const sv = host.querySelector("svg"), mq = matchMedia("(max-width:760px)");
+  const fit = () => sv.setAttribute("viewBox", mq.matches ? "118 0 564 285" : "0 0 800 285");
+  fit(); mq.addEventListener ? mq.addEventListener("change", fit) : mq.addListener(fit);
+}
+
+/* ======= túi gấm SVG ======= */
+function pouchSVG(p,i){
+  const g = "p"+i;
+  const petals = [0,72,144,216,288].map(a=>`<ellipse cx="0" cy="-6" rx="3.6" ry="6" transform="rotate(${a})"/>`).join("");
+  const blossom = (x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="#FFE9B0" stroke="#C98A2E" stroke-width=".8">${petals}<circle r="2.6" fill="#C8202C" stroke="none"/></g>`;
+  return `<svg viewBox="0 0 120 150" aria-hidden="true">
+  <defs>
+    <radialGradient id="${g}b" cx=".42" cy=".42" r=".7"><stop offset="0" stop-color="${p.l}"/><stop offset=".55" stop-color="${p.m}"/><stop offset="1" stop-color="${p.d}"/></radialGradient>
+    <linearGradient id="${g}f" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${p.l}"/><stop offset="1" stop-color="${p.m}"/></linearGradient>
+    <linearGradient id="${g}s" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="${g}g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFF0C4"/><stop offset="1" stop-color="#C98A2E"/></linearGradient>
+  </defs>
+  <ellipse cx="60" cy="146" rx="40" ry="4" fill="#000" opacity=".35"/>
+  <!-- thân -->
+  <path d="M30 60 C10 76 8 118 22 134 C36 148 84 148 98 134 C112 118 110 76 90 60 C80 54 40 54 30 60Z" fill="url(#${g}b)"/>
+  <path d="M30 60 C10 76 8 118 22 134 C36 148 84 148 98 134 C112 118 110 76 90 60 C80 54 40 54 30 60Z" fill="none" stroke="${p.d}" stroke-width="1.2"/>
+  <!-- hoa văn thêu: dây leo vàng -->
+  <g fill="none" stroke="url(#${g}g)" stroke-width="1.3" stroke-linecap="round" opacity=".95">
+    <path d="M20 118 C30 108 32 96 26 86"/><path d="M100 118 C90 108 88 96 94 86"/>
+    <path d="M24 130 C40 140 80 140 96 130" stroke-dasharray="1.5 3"/>
+    <path d="M30 70 C36 66 42 66 46 70"/><path d="M90 70 C84 66 78 66 74 70"/>
+  </g>
+  ${blossom(26,98,.85)}${blossom(94,98,.85)}${blossom(40,128,.6)}${blossom(80,128,.6)}
+  <g fill="#9FCB7A" opacity=".9"><ellipse cx="33" cy="108" rx="2.4" ry="5" transform="rotate(35 33 108)"/><ellipse cx="87" cy="108" rx="2.4" ry="5" transform="rotate(-35 87 108)"/></g>
+  <!-- huy hiệu chữ -->
+  <circle cx="60" cy="102" r="19" fill="url(#${g}g)"/>
+  <circle cx="60" cy="102" r="15.5" fill="#FFF7E6" stroke="${p.d}" stroke-width=".8"/>
+  <circle cx="60" cy="102" r="13" fill="none" stroke="#E0A443" stroke-width=".8" stroke-dasharray="1.2 2"/>
+  <text x="60" y="110" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="20" fill="#B3141F">${p.ch}</text>
+  <!-- ánh lụa -->
+  <path d="M28 66 C16 82 16 112 26 128 C30 104 32 86 44 64Z" fill="url(#${g}s)"/>
+  <!-- miệng túi nhún -->
+  <g class="frill">
+    <path d="M36 58 C30 46 28 34 34 24 C40 30 44 20 51 27 C55 18 65 18 69 27 C76 20 80 30 86 24 C92 34 90 46 84 58 Q60 64 36 58Z" fill="url(#${g}f)" stroke="${p.d}" stroke-width="1"/>
+    <g fill="none" stroke="${p.d}" stroke-width=".9" opacity=".55"><path d="M44 30 C46 40 45 50 44 57"/><path d="M60 24 C60 36 60 48 60 60"/><path d="M76 30 C74 40 75 50 76 57"/></g>
+    <path d="M36 25 C40 29 44 21 51 27 C55 19 65 19 69 27 C76 21 80 29 84 25" fill="none" stroke="#FFE9B0" stroke-width="1" opacity=".7"/>
+  </g>
+  <!-- dây rút -->
+  <path d="M33 58 Q60 67 87 58" fill="none" stroke="url(#${g}g)" stroke-width="3.4" stroke-linecap="round"/>
+  <g class="bow">
+    <ellipse cx="51" cy="60" rx="8" ry="4.6" fill="none" stroke="url(#${g}g)" stroke-width="2.4" transform="rotate(-18 51 60)"/>
+    <ellipse cx="69" cy="60" rx="8" ry="4.6" fill="none" stroke="url(#${g}g)" stroke-width="2.4" transform="rotate(18 69 60)"/>
+    <circle cx="60" cy="62" r="3.4" fill="#F2C46B" stroke="#C98A2E"/>
+  </g>
+  <!-- dây tua bên phải -->
+  <path d="M87 58 C96 66 100 74 102 84" fill="none" stroke="url(#${g}g)" stroke-width="1.8"/>
+  <circle cx="102" cy="86" r="3.6" fill="#7FD1B9" stroke="#2F8A72" stroke-width=".8"/>
+  <circle cx="102" cy="93" r="2.6" fill="#F2C46B"/>
+  <path d="M98 95 H106 L108 120 Q102 124 96 120Z" fill="${p.t}"/>
+  <g stroke="#000" stroke-opacity=".18" stroke-width=".6"><path d="M100 97 L99 120"/><path d="M102 97 V121"/><path d="M104 97 L105 120"/></g>
+  <!-- dây tua bên trái -->
+  <path d="M33 58 C24 66 20 74 18 84" fill="none" stroke="url(#${g}g)" stroke-width="1.8"/>
+  <circle cx="18" cy="86" r="3.6" fill="#FFB3A8" stroke="#C8202C" stroke-width=".8"/>
+  <path d="M14 89 H22 L24 112 Q18 116 12 112Z" fill="${p.t}"/>
+  </svg>`;
+}
+const wrap = $("#pouches");
+wrap.innerHTML = POUCH.map((p,i)=>`<button class="pouch" type="button" data-i="${i}" aria-label="Túi gấm số ${i+1}, chữ ${p.ch}"><span class="glow"></span>${pouchSVG(p,i)}<span class="scroll"></span></button>`).join("");
+
+/* ======= trạng thái ======= */
+let state = store.get(), busy = false, testMode = !CFG.api;
+if (state && (state.demo || state.test)) { state = null; store.set(null); }
+const nm = $("#nm"), ph = $("#ph");
+if (state){ nm.value = state.name || ""; ph.value = state.phone || ""; }
+const normPhone = v => { let d = String(v||"").replace(/\D/g,""); if (d.startsWith("84") && d.length===11) d = "0"+d.slice(2); return /^0\d{9}$/.test(d) ? d : ""; };
+const artFor = (tier, code) => { let h=0; for (const c of code) h=(h*31+c.charCodeAt(0))>>>0; return tier.art[h % tier.art.length]; };
+
+function lock(openIdx){
+  const test = state && (state.test || state.demo);
+  document.querySelectorAll(".pouch").forEach((b,i)=>{
+    b.classList.remove("shaking"); b.classList.add("locked");
+    if (i===openIdx){ b.classList.add("open"); if (state.tier==="AN") b.classList.add("hidden-ed"); }
+    else b.classList.add("dim");
+  });
+  $("#hint").innerHTML = test
+    ? 'Đây là lượt thử nghiệm. <button type="button" id="again">Xem lại quà</button> · <button type="button" id="reset">Mở túi khác</button>'
+    : 'Anh/chị/bạn đã mở túi rồi. <button type="button" id="again">Xem lại quà của mình</button>';
+  $("#again").onclick = () => showResult(true);
+  if (test) $("#reset").onclick = resetPouches;
+  $("#nameForm .ok").textContent = "Xem quà";
+}
+function resetPouches(){
+  state = null;
+  document.querySelectorAll(".pouch").forEach(b=>b.classList.remove("open","dim","locked","hidden-ed","shaking"));
+  $("#nameForm .ok").textContent = "Chọn túi";
+  $("#hint").textContent = "Mời Anh/chị/bạn chọn thêm 1 túi gấm (bản thử nghiệm).";
+}
+if (state) lock(state.box);
+if (!CFG.api) $("#testbar").hidden = false;
+else fetch(CFG.api + (CFG.api.includes("?")?"&":"?") + "action=mode").then(r=>r.json()).then(m=>{ if (m && m.test){ testMode = true; $("#testbar").hidden = false; } }).catch(()=>{});
+
+function nudge(msg, el){
+  const f=$("#nameForm"); f.classList.remove("shake"); void f.offsetWidth; f.classList.add("shake");
+  $("#hint").textContent = msg; el.focus();
+}
+function validate(){
+  if (!nm.value.trim()){ nudge("Anh/chị/bạn nhập tên trước để Thầy ghi lên thiệp Tết nhé.", nm); return null; }
+  const phone = normPhone(ph.value);
+  if (!phone){ nudge("Số Zalo chưa đúng, Anh/chị/bạn kiểm tra lại giúp Thầy nhé (10 số, bắt đầu bằng 0).", ph); return null; }
+  return {name:nm.value.trim(), phone};
+}
+$("#nameForm").addEventListener("submit", e=>{
+  e.preventDefault(); music.autoStart();
+  if (state){ showResult(true); return; }
+  const v = validate(); if (!v) return;
+  $("#hint").textContent = "Mời " + v.name + " chọn 1 túi gấm. Chọn bằng cả tấm lòng nhé!";
+  document.activeElement && document.activeElement.blur(); wrap.scrollIntoView({behavior:"smooth",block:"center"});
+});
+
+/* bốc thăm: Google Sheet (thật) hoặc trên máy (thử) */
+function drawDemo(name, phone, box){
+  const take = urn => { const ks=Object.keys(urn).filter(k=>urn[k]>0), t=ks.reduce((a,k)=>a+urn[k],0); if(!t) return null; let r=Math.random()*t; for(const k of ks){ if((r-=urn[k])<0){ urn[k]--; return k; } } };
+  const tier = take(CFG.demoUrn) || "05";
+  return Promise.resolve({ok:true, existing:false, name, box, tier, code:"GY27-"+tier+"-"+rnd(4), ref:"GT27-"+rnd(5), date:new Date().toISOString(), demo:true});
+}
+async function drawServer(name, phone, box){
+  const u = CFG.api + (CFG.api.includes("?")?"&":"?") + "action=draw&name=" + encodeURIComponent(name) + "&phone=" + phone + "&box=" + box;
+  const r = await fetch(u, {redirect:"follow"}); return r.json();
+}
+const ERR = {
+  phone:"Số Zalo chưa đúng, Anh/chị/bạn kiểm tra lại giúp Thầy nhé.",
+  name:"Anh/chị/bạn nhập tên giúp Thầy nhé.",
+  closed:"Chương trình mở túi gấm đã kết thúc. Hẹn Anh/chị/bạn dịp sau nhé!",
+  busy:"Đang có nhiều người mở túi cùng lúc, Anh/chị/bạn thử lại sau vài giây nhé."
+};
+
+wrap.addEventListener("click", async e=>{
+  const b = e.target.closest(".pouch"); if (!b || busy) return;
+  music.autoStart();
+  if (state){ showResult(true); return; }
+  const v = validate(); if (!v) return;
+  busy = true;
+  const box = +b.dataset.i, t0 = Date.now();
+  b.classList.add("shaking");
+  $("#hint").textContent = "Đang mở túi…";
+  let res = null;
+  try{ res = await (CFG.api ? drawServer(v.name, v.phone, box) : drawDemo(v.name, v.phone, box)); }catch(err){ res = null; }
+  const wait = Math.max(0, 1100 - (Date.now()-t0)); await new Promise(r=>setTimeout(r, wait));
+  if (!res || !res.ok){
+    b.classList.remove("shaking"); busy = false;
+    $("#hint").textContent = (res && ERR[res.error]) || "Mạng đang chập chờn, Anh/chị/bạn thử mở lại giúp Thầy nhé.";
+    return;
+  }
+  const tier = CFG.tiers.find(t=>t.id===res.tier) || CFG.tiers[CFG.tiers.length-1];
+  state = {name:res.name || v.name, phone:v.phone, box: (res.existing && res.box>=0) ? res.box : box, tier:tier.id,
+           ref:res.ref || "", code:res.code, art:artFor(tier, res.code), date:res.date || new Date().toISOString(), existing:!!res.existing, demo:!!res.demo};
+  state.test = !!res.test;
+  if (state.test || state.demo){ testMode = true; $("#testbar").hidden = false; } else store.set(state);
+  const pb = document.querySelectorAll(".pouch")[state.box] || b;
+  b.classList.remove("shaking"); pb.classList.add("open");
+  if (tier.hidden) pb.classList.add("hidden-ed");
+  const r = pb.getBoundingClientRect();
+  burst(r.left+r.width/2, r.top+r.height*.3, tier.hidden || tier.big ? 280 : 160);
+  fw.boost(tier.hidden || tier.big ? 10 : 5);
+  setTimeout(()=>{ lock(state.box); showResult(state.existing); busy=false; }, 1000);
+});
+
+/* ======= kết quả ======= */
+function showResult(again){
+  const tier = CFG.tiers.find(t=>t.id===state.tier), a = ART[state.art];
+  $("#result").classList.toggle("hidden-ed", !!tier.hidden);
+  $("#rArt").src = a.img; $("#rArt").alt = a.hz;
+  $("#rHello").textContent = (state.existing && !again ? "SỐ ZALO NÀY ĐÃ MỞ TÚI · QUÀ CỦA " : again ? "QUÀ TẾT CỦA " : "CHÚC MỪNG ") + state.name.toUpperCase();
+  $("#rTitle").innerHTML = tier.title;
+  $("#rDesc").textContent = tier.desc;
+  $("#rHz").textContent = a.hz; $("#rPy").textContent = a.py; $("#rVi").textContent = a.vi;
+  $("#rRef").textContent = state.ref || "";
+  $("#rExtra").classList.toggle("show", !!state.ref);
+  $("#refBtn").textContent = "Gửi người thân"; $("#refBtn").classList.remove("done");
+  $("#rCode").textContent = state.code;
+  const d = new Date(state.date || Date.now());
+  $("#rCodeLb").textContent = "MÃ QUÀ · NHẬN NGÀY " + d.toLocaleDateString("vi-VN",{day:"2-digit",month:"2-digit",year:"numeric"}) + (state.demo || state.test ? " · BẢN THỬ NGHIỆM" : "");
+  $("#copyBtn").textContent = "Sao chép"; $("#copyBtn").classList.remove("done");
+  $("#resOv").classList.add("show");
+}
+function msgText(){
+  const tier = CFG.tiers.find(t=>t.id===state.tier);
+  return "Thầy ơi, em là " + state.name + ". Em mở được túi: " + tier.short + ". Mã quà: " + state.code + (state.ref ? ". Mã tặng người thân: " + state.ref : "");
+}
+async function copyText(t){
+  try{ await navigator.clipboard.writeText(t); return true; }
+  catch(e){
+    const ta=document.createElement("textarea"); ta.value=t; ta.style.cssText="position:fixed;opacity:0"; document.body.appendChild(ta); ta.select();
+    let ok=false; try{ ok=document.execCommand("copy"); }catch(_){}
+    ta.remove(); return ok;
+  }
+}
+const copyMsg = () => copyText(msgText());
+$("#refBtn").onclick = async ()=>{
+  const ok = await copyText("Năm mới mình gửi bạn mã quà học tiếng Trung cùng Guangyu Laoshi: " + state.ref + ". Đăng ký khóa đầu tiên được giảm 5% học phí (trong 3 tháng). Nhắn Zalo Thầy 0358 840 411 để được tư vấn nhé!");
+  const b=$("#refBtn"); b.textContent = ok ? "Đã chép lời mời" : "Hãy chép tay"; b.classList.toggle("done", ok);
+};
+$("#copyBtn").onclick = async ()=>{ const ok = await copyMsg(); const b=$("#copyBtn"); b.textContent = ok ? "Đã chép" : "Hãy chép tay"; b.classList.toggle("done", ok); };
+$("#zaloBtn").addEventListener("click", ()=>{ copyMsg(); });
+$("#rSpk").onclick = ()=>{
+  try{
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(ART[state.art].hz); u.lang="zh-CN"; u.rate=.8;
+    const v = speechSynthesis.getVoices().find(v=>/zh[-_]CN/i.test(v.lang)); if (v) u.voice=v;
+    speechSynthesis.speak(u);
+  }catch(e){}
+};
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest(".overlay").classList.remove("show"));
+document.querySelectorAll(".overlay").forEach(o=>o.addEventListener("click",e=>{ if(e.target===o) o.classList.remove("show"); }));
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") document.querySelectorAll(".overlay.show").forEach(o=>o.classList.remove("show")); });
+$("#rulesBtn").onclick = ()=> $("#rulesOv").classList.add("show");
+
+/* ======= nhạc nền ======= */
+const music = (()=>{
+  const au = $("#bgm"), btn = $("#music");
+  let wanted = true; try{ wanted = localStorage.getItem("gy_music") !== "0"; }catch(e){}
+  let failed = false;
+  au.volume = .55;
+  au.addEventListener("error", ()=>{ failed = true; btn.classList.add("off"); btn.classList.remove("on"); btn.title = "Chưa có file nhạc nền"; });
+  const play = ()=> au.play().then(()=>btn.classList.add("on")).catch(()=>{});
+  btn.onclick = ()=>{
+    if (failed) return;
+    if (au.paused){ wanted = true; play(); } else { wanted = false; au.pause(); btn.classList.remove("on"); }
+    try{ localStorage.setItem("gy_music", wanted ? "1" : "0"); }catch(e){}
+  };
+  let started = false;
+  return { autoStart(){ if (!started && wanted && !failed){ started = true; play(); } } };
+})();
+addEventListener("pointerdown", ()=>music.autoStart(), {once:true});
+
+/* ======= thiệp Tết 1080×1350 ======= */
+function loadImg(src){ return new Promise((res,rej)=>{ const i=new Image(); i.onload=()=>res(i); i.onerror=rej; i.src=src; }); }
+function wrapText(ctx, text, x, y, maxW, lh){
+  const words = text.split(" "); let line="", lines=[];
+  for (const w of words){ const t = line ? line+" "+w : w; if (ctx.measureText(t).width > maxW && line){ lines.push(line); line=w; } else line=t; }
+  lines.push(line); lines.forEach((l,i)=>ctx.fillText(l, x, y+i*lh)); return lines.length;
+}
+$("#cardBtn").onclick = async ()=>{
+  const btn = $("#cardBtn"), old = btn.textContent; btn.textContent = "Đang tạo thiệp…";
+  try{
+    await Promise.all(["800 44px 'Playfair Display'","italic 600 30px 'Playfair Display'","400 80px 'Ma Shan Zheng'","600 28px 'Be Vietnam Pro'"].map(f=>document.fonts.load(f,"福年Tết")));
+    const a = ART[state.art], tier = CFG.tiers.find(t=>t.id===state.tier);
+    const [art, logo, bg] = await Promise.all([loadImg(a.img), loadImg("img/logo-kem.png"), loadImg("img/nen-tet.jpg")]);
+    const W=1080,H=1350, c=document.createElement("canvas"); c.width=W; c.height=H; const x=c.getContext("2d");
+    const s = Math.max(W/bg.width, H/bg.height); x.drawImage(bg,(W-bg.width*s)/2,0,bg.width*s,bg.height*s);
+    const gr=x.createLinearGradient(0,0,0,H); gr.addColorStop(0,"rgba(8,8,26,.72)"); gr.addColorStop(.45,"rgba(60,6,10,.55)"); gr.addColorStop(1,"rgba(40,4,8,.92)");
+    x.fillStyle=gr; x.fillRect(0,0,W,H);
+    x.strokeStyle="#F2C46B"; x.lineWidth=3; x.strokeRect(34,34,W-68,H-68); x.lineWidth=1; x.strokeRect(46,46,W-92,H-92);
+    x.drawImage(logo,78,74,84,84);
+    x.textBaseline="alphabetic"; x.fillStyle="#FFF7E6"; x.font="800 30px 'Playfair Display'"; x.fillText("GUANGYU HANYU",180,110);
+    x.fillStyle="#F2C46B"; x.font="italic 600 22px 'Playfair Display'"; x.fillText("Tiếng Trung cùng Guangyu Laoshi",180,144);
+    x.textAlign="right"; x.font="400 44px 'Ma Shan Zheng'"; x.fillText("丁未年 · 新年",W-80,124); x.textAlign="left";
+    let ah, aw, ax, ay;
+    if (tier.hidden){ aw=920; ah=aw*art.height/art.width; ax=(W-aw)/2; ay=230; } else { ah=620; aw=ah*art.width/art.height; ax=(W-aw)/2; ay=200; }
+    x.save(); x.shadowColor="rgba(0,0,0,.5)"; x.shadowBlur=36; x.shadowOffsetY=14; x.fillStyle="#F2C46B"; x.fillRect(ax-5,ay-5,aw+10,ah+10); x.restore();
+    x.drawImage(art,ax,ay,aw,ah);
+    let y = ay+ah+(tier.hidden?110:96); x.textAlign="center";
+    const gg=x.createLinearGradient(0,y-70,0,y); gg.addColorStop(0,"#FFF6D6"); gg.addColorStop(1,"#E0A443");
+    x.fillStyle=gg; x.font="400 86px 'Ma Shan Zheng'"; x.fillText(a.hz, W/2, y);
+    y+=48; x.fillStyle="#FFE9B0"; x.font="600 28px 'Be Vietnam Pro'"; x.fillText(a.py, W/2, y);
+    y+=40; x.fillStyle="#FFF7E6"; x.font="italic 600 28px 'Playfair Display'"; x.fillText(a.vi, W/2, y);
+    y+=66; x.fillStyle="#fff"; x.font="800 40px 'Playfair Display'"; wrapText(x, "Chúc " + state.name + " năm mới vạn sự như ý!", W/2, y, 880, 50);
+    const by=H-176; x.fillStyle="#FFF7E6"; x.beginPath(); (x.roundRect? x.roundRect(150,by,W-300,88,12) : x.rect(150,by,W-300,88)); x.fill();
+    x.strokeStyle="#C98A2E"; x.lineWidth=2; x.stroke();
+    x.fillStyle="#8E0F1A"; x.font="800 32px 'Playfair Display'"; x.fillText(tier.short, W/2, by+40);
+    x.fillStyle="#6B4A1A"; x.font="600 22px 'Be Vietnam Pro'"; x.fillText("Mã quà " + state.code + "  ·  Zalo 0358 840 411", W/2, by+72);
+    const link = document.createElement("a"); link.download = "thiep-tet-guangyu-hanyu.png"; link.href = c.toDataURL("image/png");
+    document.body.appendChild(link); link.click(); link.remove();
+    btn.textContent = "Đã tải thiệp";
+  }catch(e){ btn.textContent = "Chưa tải được, thử lại nhé"; }
+  setTimeout(()=>btn.textContent=old, 2500);
+};
+
+/* ======= pháo hoa nền ======= */
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fw = (()=>{
+  const cv=$("#fw"), cx=cv.getContext("2d"); let W,H,parts=[],rockets=[],sparks=[],next=0,extra=0;
+  const size=()=>{ const d=Math.min(devicePixelRatio||1,2); W=innerWidth; H=innerHeight; cv.width=W*d; cv.height=H*d; cx.setTransform(d,0,0,d,0,0); };
+  addEventListener("resize",size); size();
+  const COLS=[["#FFE9B0","#F2C46B"],["#FF6B5E","#FFD27A"],["#FFFFFF","#FFE9B0"],["#FFB347","#FF5A4E"],["#FF4D6D","#FFE08A"]];
+  const small = () => W < 760;
+  function explode(x,y,big){
+    const [c1,c2]=COLS[Math.random()*COLS.length|0], type=Math.random();
+    const n=(small()?50:80)+Math.random()*(small()?30:60)|0, sp=(big?3.4:2)+Math.random()*2;
+    for(let i=0;i<n;i++){
+      const a=i/n*Math.PI*2+Math.random()*.08, v=type<.3 ? sp : sp*(.35+Math.random()*.75);
+      parts.push({x,y,px:x,py:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:0,m:(type>.8?110:65)+Math.random()*40,c:Math.random()<.5?c1:c2,g:type>.8?.045:.03,w:type>.8?1.4:2});
+    }
+    for(let i=0;i<14;i++) sparks.push({x:x+(Math.random()-.5)*120,y:y+(Math.random()-.5)*120,l:0,m:30+Math.random()*30,c:c1});
+  }
+  function launch(big){
+    const x=W*(.08+Math.random()*.84), ty=H*(.05+Math.random()*.38);
+    rockets.push({x,y:H+10,px:x,py:H+10,vx:(Math.random()-.5)*1.2,vy:-(Math.sqrt(2*.12*(H-ty))),ty,big});
+  }
+  function tick(t){
+    if (!document.hidden){
+      if (t>next){ launch(extra>0); if(Math.random()<.45) launch(false); next = t + (extra>0 ? 160 : 380+Math.random()*620); if(extra>0) extra--; }
+      if (sparks.length<70 && Math.random()<.6) sparks.push({x:Math.random()*W,y:Math.random()*H*.55,l:0,m:70+Math.random()*90,c:"#FFE9B0"});
+      cx.globalCompositeOperation="destination-out"; cx.fillStyle="rgba(0,0,0,.2)"; cx.fillRect(0,0,W,H);
+      cx.globalCompositeOperation="lighter";
+      for(const r of rockets){ r.px=r.x; r.py=r.y; r.vy+=.12; r.x+=r.vx; r.y+=r.vy;
+        cx.globalAlpha=.9; cx.strokeStyle="#FFD99A"; cx.lineWidth=2; cx.beginPath(); cx.moveTo(r.px,r.py+6); cx.lineTo(r.x,r.y); cx.stroke();
+        if (r.vy>=-.5 || r.y<=r.ty){ r.done=true; explode(r.x,r.y,r.big); } }
+      rockets=rockets.filter(r=>!r.done);
+      for(const p of parts){ p.px=p.x; p.py=p.y; p.vx*=.982; p.vy=p.vy*.982+p.g; p.x+=p.vx; p.y+=p.vy; p.l++;
+        cx.globalAlpha=Math.max(1-p.l/p.m,0); cx.strokeStyle=p.c; cx.lineWidth=p.w;
+        cx.beginPath(); cx.moveTo(p.px,p.py); cx.lineTo(p.x,p.y); cx.stroke(); }
+      parts=parts.filter(p=>p.l<p.m);
+      for(const s of sparks){ s.l++; cx.globalAlpha=Math.sin(s.l/s.m*Math.PI)*.85; cx.fillStyle=s.c; cx.beginPath(); cx.arc(s.x,s.y,1.3,0,7); cx.fill(); }
+      sparks=sparks.filter(s=>s.l<s.m);
+      cx.globalAlpha=1; cx.globalCompositeOperation="source-over";
+    }
+    requestAnimationFrame(tick);
+  }
+  if (!reduce) requestAnimationFrame(tick);
+  return { boost(n){ extra+=n; next=0; } };
+})();
+
+/* ======= pháo giấy khi mở túi ======= */
+const cv=$("#cf"), cx=cv.getContext("2d"); let bits=[], raf=null;
+function csize(){ const d=Math.min(devicePixelRatio||1,2); cv.width=innerWidth*d; cv.height=innerHeight*d; cx.setTransform(d,0,0,d,0,0); }
+addEventListener("resize",csize); csize();
+function burst(x,y,n){
+  const cols=["#C8202C","#F2C46B","#FFF7E6","#E0A443","#FF6B5E"];
+  for(let i=0;i<n;i++) bits.push({x,y,vx:(Math.random()-.5)*15,vy:-Math.random()*15-5,s:Math.random()*7+4,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:cols[i%cols.length],l:0,sq:Math.random()<.55});
+  if(!raf) loop();
+}
+function loop(){
+  cx.clearRect(0,0,innerWidth,innerHeight);
+  for(const p of bits){ p.vy+=.36; p.vx*=.985; p.x+=p.vx; p.y+=p.vy; p.r+=p.vr; p.l++;
+    cx.save(); cx.translate(p.x,p.y); cx.rotate(p.r); cx.fillStyle=p.c;
+    if(p.sq) cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2); else { cx.beginPath(); cx.arc(0,0,p.s/2.4,0,7); cx.fill(); }
+    cx.restore(); }
+  bits=bits.filter(p=>p.y<innerHeight+40 && p.l<260);
+  raf = bits.length ? requestAnimationFrame(loop) : (cx.clearRect(0,0,innerWidth,innerHeight), null);
+}
+}
+</script>
+</body>
+</html>
