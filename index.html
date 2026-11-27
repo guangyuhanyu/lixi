@@ -178,6 +178,15 @@ footer button{text-decoration:underline;text-underline-offset:3px}
 .rules .zh{color:var(--red);font-size:14px}
 .rules ol{margin:14px 0 0 20px;display:grid;gap:8px;font-size:14px;line-height:1.55}
 .rules li::marker{color:var(--red);font-weight:700}
+.rules li b{color:var(--red-d)}
+.rules .ex{margin-top:8px;display:grid;gap:6px}
+.rules .ex div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;background:#FFF0C4;border:1px solid #EBCB86;border-radius:8px;padding:8px 12px;font-size:13.5px}
+.rules .ex span{flex:1 1 200px;color:#4a2a22}
+.rules .ex i{flex-basis:100%;font-style:normal;font-size:12.5px;color:#8a6a3a}
+#calcRule.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,60%{background:#FFE9B0}100%{background:transparent}}
+.howcalc{color:var(--red);text-decoration:underline;text-underline-offset:3px;font-size:inherit;font-weight:600}
+#rulesOv{z-index:26}
 
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:30}
 .cardview{position:relative;width:min(440px,100%);max-height:calc(100dvh - 28px);overflow:auto;background:var(--cream);border-radius:12px;padding:58px 16px 14px;text-align:center;box-shadow:0 0 0 3px var(--gold),0 30px 60px rgba(0,0,0,.5)}
@@ -302,7 +311,7 @@ footer button{text-decoration:underline;text-underline-offset:3px}
         <a class="btn red" id="zaloBtn" href="https://zalo.me/0358840411" target="_blank" rel="noopener">Gửi mã cho Thầy qua Zalo</a>
         <button class="btn gold" id="cardBtn" type="button">Tải thiệp Tết</button>
       </div>
-      <div class="terms-mini" id="rTerms">Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã; mức giảm % được tính trên phần học phí đến 3.000.000đ. Lớp nhóm: cả nhóm cùng mở túi rồi chọn 1 mã ưng ý nhất cho cả lớp. Lì xì Thầy chuyển qua Zalo, Anh/chị/bạn kết bạn Zalo 0358 840 411 với Thầy để nhận. Mã tặng người thân dùng 1 lần cho học viên mới, trong vòng 3 tháng.</div>
+      <div class="terms-mini" id="rTerms">Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã. Lớp nhóm dùng 1 mã cho cả lớp. Lì xì Thầy chuyển qua Zalo, Anh/chị/bạn kết bạn Zalo 0358 840 411 với Thầy để nhận. Mã tặng người thân dùng 1 lần cho học viên mới, trong vòng 3 tháng. <button type="button" class="howcalc" id="howBtn">Xem cách tính ưu đãi</button></div>
     </div>
   </div>
 </div>
@@ -317,7 +326,13 @@ footer button{text-decoration:underline;text-underline-offset:3px}
       <li>Mỗi túi có 1 phần quà chính: giảm 5%, 8%, 10% học phí, tặng thêm 1 buổi học, hoặc bao lì xì 66.000đ (六六大顺) hay 168.000đ (一路发, chỉ 1 bao). Mỗi giải có số suất giới hạn; khi hết suất, túi sẽ là giảm 5%.</li>
       <li>Túi ẩn 隐藏款 giảm 20% học phí: cả mùa Tết chỉ có 1 suất, có người trúng là hết.</li>
       <li>Lì xì Thầy chuyển qua Zalo, Anh/chị/bạn kết bạn Zalo 0358 840 411 với Thầy để nhận.</li>
-      <li>Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã. Mức giảm % được tính trên phần học phí đến 3.000.000đ, để các khóa ngắn hay dài đều nhận ưu đãi đồng đều.</li>
+      <li>Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã.</li>
+      <li id="calcRule"><b>Cách tính ưu đãi giảm %:</b> phần trăm được tính trên học phí của khóa, tối đa đến mức học phí 3.000.000đ. Khóa có học phí cao hơn thì vẫn tính trên 3.000.000đ.
+        <div class="ex">
+          <div><span>Ví dụ 1: khóa học phí 2.000.000đ, trúng giảm 10%</span><b>giảm 200.000đ</b></div>
+          <div><span>Ví dụ 2: khóa học phí 5.000.000đ, trúng giảm 10%</span><b>giảm 300.000đ</b><i>(tính trên 3.000.000đ)</i></div>
+        </div>
+      </li>
       <li>Túi nào cũng kèm 1 mã tặng người thân: người thân, bạn bè đăng ký khóa đầu tiên được giảm 5% học phí, trong vòng 3 tháng, mỗi mã dùng 1 lần.</li>
       <li>Lớp nhóm: các bạn trong nhóm đều mở túi được, rồi cùng chọn 1 mã ưng ý nhất áp dụng cho cả lớp. Tặng 1 buổi thì cả lớp cùng học thêm; lì xì là quà riêng của người trúng.</li>
       <li>Không áp dụng cùng chương trình khác, không quy đổi ưu đãi thành tiền mặt.</li>
@@ -656,6 +671,10 @@ document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest(".o
 document.querySelectorAll(".overlay").forEach(o=>o.addEventListener("click",e=>{ if(e.target===o) o.classList.remove("show"); }));
 document.addEventListener("keydown",e=>{ if(e.key==="Escape") document.querySelectorAll(".overlay.show").forEach(o=>o.classList.remove("show")); });
 $("#rulesBtn").onclick = ()=> $("#rulesOv").classList.add("show");
+$("#howBtn").onclick = ()=>{
+  $("#rulesOv").classList.add("show");
+  const li=$("#calcRule"); setTimeout(()=>{ li.scrollIntoView({block:"center",behavior:"smooth"}); li.classList.remove("flash"); void li.offsetWidth; li.classList.add("flash"); },120);
+};
 
 /* ======= nhạc nền ======= */
 const music = (()=>{
