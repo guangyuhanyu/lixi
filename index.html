@@ -180,6 +180,11 @@ footer button{text-decoration:underline;text-underline-offset:3px}
 .rules li::marker{color:var(--red);font-weight:700}
 
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:30}
+.cardview{position:relative;width:min(440px,100%);max-height:calc(100dvh - 28px);overflow:auto;background:var(--cream);border-radius:12px;padding:58px 16px 14px;text-align:center;box-shadow:0 0 0 3px var(--gold),0 30px 60px rgba(0,0,0,.5)}
+.cardview img{display:block;width:100%;height:auto;border-radius:6px;-webkit-touch-callout:default;user-select:auto}
+.cardview p{color:var(--ink);font-size:14px;line-height:1.5;margin-top:10px}
+.cardview b{color:var(--red-d)}
+#cardOv{z-index:25}
 .testbar{position:fixed;z-index:15;top:0;left:50%;transform:translateX(-50%);background:linear-gradient(180deg,#FFE9B0,#F2C46B);color:#5E0A12;font:700 11.5px "Be Vietnam Pro";letter-spacing:.08em;padding:5px 14px;border-radius:0 0 10px 10px;box-shadow:0 4px 12px rgba(0,0,0,.35);white-space:nowrap}
 .testbar[hidden]{display:none}
 
@@ -212,6 +217,9 @@ footer button{text-decoration:underline;text-underline-offset:3px}
   .result .info{padding:18px 16px 20px}
   .bless .hz{font-size:32px}
   .extra{flex-wrap:wrap}
+  .codebox{flex-wrap:wrap}
+  .codebox button{width:100%;margin-left:0}
+  .result .info{padding-top:26px}
   .refbtn{width:100%;margin-left:0}
 }
 @media (max-height:780px) and (min-width:761px){ .lead{display:none} }
@@ -294,7 +302,7 @@ footer button{text-decoration:underline;text-underline-offset:3px}
         <a class="btn red" id="zaloBtn" href="https://zalo.me/0358840411" target="_blank" rel="noopener">Gửi mã cho Thầy qua Zalo</a>
         <button class="btn gold" id="cardBtn" type="button">Tải thiệp Tết</button>
       </div>
-      <div class="terms-mini" id="rTerms">Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã. Lì xì Thầy chuyển qua Zalo, Anh/chị/bạn kết bạn Zalo 0358 840 411 với Thầy để nhận. Mã tặng người thân dùng 1 lần cho học viên mới, trong vòng 3 tháng. Lớp nhóm: ưu đãi % tính trên phần học phí của người trúng; tặng 1 buổi áp dụng cho cả nhóm, mỗi nhóm tối đa 1 mã. Không áp dụng cùng chương trình khác.</div>
+      <div class="terms-mini" id="rTerms">Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã; mức giảm % được tính trên phần học phí đến 3.000.000đ. Lớp nhóm: cả nhóm cùng mở túi rồi chọn 1 mã ưng ý nhất cho cả lớp. Lì xì Thầy chuyển qua Zalo, Anh/chị/bạn kết bạn Zalo 0358 840 411 với Thầy để nhận. Mã tặng người thân dùng 1 lần cho học viên mới, trong vòng 3 tháng.</div>
     </div>
   </div>
 </div>
@@ -309,11 +317,19 @@ footer button{text-decoration:underline;text-underline-offset:3px}
       <li>Mỗi túi có 1 phần quà chính: giảm 5%, 8%, 10% học phí, tặng thêm 1 buổi học, hoặc bao lì xì 66.000đ (六六大顺) hay 168.000đ (一路发, chỉ 1 bao). Mỗi giải có số suất giới hạn; khi hết suất, túi sẽ là giảm 5%.</li>
       <li>Túi ẩn 隐藏款 giảm 20% học phí: cả mùa Tết chỉ có 1 suất, có người trúng là hết.</li>
       <li>Lì xì Thầy chuyển qua Zalo, Anh/chị/bạn kết bạn Zalo 0358 840 411 với Thầy để nhận.</li>
-      <li>Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã.</li>
+      <li>Ưu đãi học phí dùng cho khóa tiếp theo, đăng ký trong vòng 3 tháng kể từ ngày nhận mã. Mức giảm % được tính trên phần học phí đến 3.000.000đ, để các khóa ngắn hay dài đều nhận ưu đãi đồng đều.</li>
       <li>Túi nào cũng kèm 1 mã tặng người thân: người thân, bạn bè đăng ký khóa đầu tiên được giảm 5% học phí, trong vòng 3 tháng, mỗi mã dùng 1 lần.</li>
-      <li>Lớp nhóm đóng học phí chung: ưu đãi % tính trên phần học phí của người trúng; tặng 1 buổi áp dụng cho cả nhóm, mỗi nhóm dùng tối đa 1 mã.</li>
+      <li>Lớp nhóm: các bạn trong nhóm đều mở túi được, rồi cùng chọn 1 mã ưng ý nhất áp dụng cho cả lớp. Tặng 1 buổi thì cả lớp cùng học thêm; lì xì là quà riêng của người trúng.</li>
       <li>Không áp dụng cùng chương trình khác, không quy đổi ưu đãi thành tiền mặt.</li>
     </ol>
+  </div>
+</div>
+
+<div class="overlay" id="cardOv" role="dialog" aria-modal="true">
+  <div class="cardview">
+    <button class="close" data-close aria-label="Đóng">×</button>
+    <img id="cardImg" alt="Thiệp Tết của Anh/chị/bạn">
+    <p><b>Nhấn giữ vào thiệp</b>, rồi chọn <b>"Lưu vào Ảnh"</b> (iPhone) hoặc <b>"Tải xuống hình ảnh"</b> (Android) để lưu về bộ sưu tập.</p>
   </div>
 </div>
 
@@ -607,6 +623,7 @@ function showResult(again){
   $("#rCodeLb").textContent = "MÃ QUÀ · NHẬN NGÀY " + d.toLocaleDateString("vi-VN",{day:"2-digit",month:"2-digit",year:"numeric"}) + (state.demo || state.test ? " · BẢN THỬ NGHIỆM" : "");
   $("#copyBtn").textContent = "Sao chép"; $("#copyBtn").classList.remove("done");
   $("#resOv").classList.add("show");
+  setTimeout(()=>prepareCard().catch(()=>{}), 400);
 }
 function msgText(){
   const tier = CFG.tiers.find(t=>t.id===state.tier);
@@ -665,9 +682,9 @@ function wrapText(ctx, text, x, y, maxW, lh){
   for (const w of words){ const t = line ? line+" "+w : w; if (ctx.measureText(t).width > maxW && line){ lines.push(line); line=w; } else line=t; }
   lines.push(line); lines.forEach((l,i)=>ctx.fillText(l, x, y+i*lh)); return lines.length;
 }
-$("#cardBtn").onclick = async ()=>{
-  const btn = $("#cardBtn"), old = btn.textContent; btn.textContent = "Đang tạo thiệp…";
-  try{
+/* vẽ thiệp → Blob (vẽ sẵn khi hiện thẻ quà, để bấm là lưu ngay trên điện thoại) */
+let cardCache = {code:null, blob:null, url:null, p:null};
+async function drawCard(){
     const a = ART[state.art], tier = CFG.tiers.find(t=>t.id===state.tier);
     const allText = a.hz + "丁未年·新年" + "GUANGYU HANYU Tiếng Trung cùng Guangyu Laoshi " + a.py + a.vi + "Chúc " + state.name + " năm mới vạn sự như ý! " + tier.short + " Mã quà " + state.code + " Zalo 0123456789";
     await Promise.all(["800 44px 'Playfair Display'","italic 600 30px 'Playfair Display'","400 80px 'Ma Shan Zheng'","600 28px 'Be Vietnam Pro'"].map(f=>document.fonts.load(f, allText)));
@@ -696,11 +713,38 @@ $("#cardBtn").onclick = async ()=>{
     x.strokeStyle="#C98A2E"; x.lineWidth=2; x.stroke();
     x.fillStyle="#8E0F1A"; x.font="800 32px 'Playfair Display'"; x.fillText(tier.short, W/2, by+40);
     x.fillStyle="#6B4A1A"; x.font="600 22px 'Be Vietnam Pro'"; x.fillText("Mã quà " + state.code + "  ·  Zalo 0358 840 411", W/2, by+72);
-    const link = document.createElement("a"); link.download = "thiep-tet-guangyu-hanyu.png"; link.href = c.toDataURL("image/png");
-    document.body.appendChild(link); link.click(); link.remove();
-    btn.textContent = "Đã tải thiệp";
-  }catch(e){ btn.textContent = "Chưa tải được, thử lại nhé"; }
-  setTimeout(()=>btn.textContent=old, 2500);
+    return await new Promise((res,rej)=>c.toBlob(b=>b?res(b):rej(new Error("blob")),"image/png"));
+}
+function prepareCard(){
+  if (!state) return Promise.reject();
+  if (cardCache.code===state.code && cardCache.p) return cardCache.p;
+  if (cardCache.url) URL.revokeObjectURL(cardCache.url);
+  cardCache = {code:state.code, blob:null, url:null, p:null};
+  const code = state.code;
+  cardCache.p = drawCard().then(b=>{ if (cardCache.code===code){ cardCache.blob=b; cardCache.url=URL.createObjectURL(b); } return b; });
+  cardCache.p.catch(()=>{ if (cardCache.code===code) cardCache.p=null; });
+  return cardCache.p;
+}
+const isTouch = matchMedia("(pointer:coarse)").matches || /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+function showCardViewer(url){ $("#cardImg").src = url; $("#cardOv").classList.add("show"); }
+$("#cardBtn").onclick = async ()=>{
+  const btn = $("#cardBtn"), old = "Tải thiệp Tết";
+  const name = "thiep-tet-guangyu-hanyu.png";
+  if (!cardCache.blob){
+    btn.textContent = "Đang tạo thiệp…";
+    try{ await prepareCard(); }catch(e){ btn.textContent = "Chưa tạo được, thử lại nhé"; setTimeout(()=>btn.textContent=old,2500); return; }
+    btn.textContent = old;
+    if (isTouch){ showCardViewer(cardCache.url); return; }
+  }
+  const file = new File([cardCache.blob], name, {type:"image/png"});
+  if (isTouch && navigator.canShare && navigator.canShare({files:[file]})){
+    try{ await navigator.share({files:[file], title:"Thiệp Tết Guangyu Hanyu"}); return; }
+    catch(e){ if (e && e.name==="AbortError") return; }
+  }
+  if (isTouch){ showCardViewer(cardCache.url); return; }
+  const link = document.createElement("a"); link.download = name; link.href = cardCache.url;
+  document.body.appendChild(link); link.click(); link.remove();
+  btn.textContent = "Đã tải thiệp"; setTimeout(()=>btn.textContent=old, 2500);
 };
 
 /* ======= pháo hoa nền ======= */
