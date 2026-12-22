@@ -528,6 +528,8 @@ let state = store.get(), busy = false, testMode = !CFG.api;
 if (state && (state.demo || state.test)) { state = null; store.set(null); }
 const nm = $("#nm"), ph = $("#ph");
 if (state){ nm.value = state.name || ""; ph.value = state.phone || ""; }
+/* mở từ trang "Lớp của tôi": điền sẵn tên + số Zalo */
+{ const q = new URLSearchParams(location.search); if (!nm.value && q.get("ten")) nm.value = q.get("ten").slice(0, 28); if (!ph.value && q.get("sdt")) ph.value = q.get("sdt").replace(/[^\d+]/g, "").slice(0, 14); }
 const normPhone = v => { let d = String(v||"").replace(/\D/g,""); if (d.startsWith("84") && d.length===11) d = "0"+d.slice(2); return /^0\d{9}$/.test(d) ? d : ""; };
 const artFor = (tier, code) => { let h=0; for (const c of code) h=(h*31+c.charCodeAt(0))>>>0; return tier.art[h % tier.art.length]; };
 
